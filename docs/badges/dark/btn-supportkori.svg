@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="54" viewBox="0 0 290 54" role="img" aria-label="SUPPORT SUPPORTKORI">
+  <defs>
+    <clipPath id="bclip_supportkori_dark">
+      <rect x="4" y="4" width="282" height="46" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="bleft_supportkori_dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2a30" stop-opacity="0.82"/><stop offset="100%" stop-color="#18181c" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="bright_supportkori_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="50%" stop-color="#ff5252"/>
+      <stop offset="100%" stop-color="#e63946"/>
+    </linearGradient>
+    <linearGradient id="bbevel_supportkori_dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="bshim_supportkori_dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="bglow_supportkori_dark" x="-12%" y="-20%" width="124%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#ff5252" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="282" height="46" rx="14" fill="#000000" opacity="0.22" filter="url(#bglow_supportkori_dark)"/>
+
+  <g clip-path="url(#bclip_supportkori_dark)">
+    <rect x="4" y="4" width="124" height="46" fill="url(#bleft_supportkori_dark)"/>
+    <rect x="128" y="4" width="158" height="46" fill="url(#bright_supportkori_dark)"/>
+    <rect x="4" y="4" width="282" height="46" fill="url(#bbevel_supportkori_dark)"/>
+    <line x1="128" y1="4" x2="128" y2="50" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+    <polygon points="-50,0 10,0 -12,54 -72,54" fill="url(#bshim_supportkori_dark)">
+      <animateTransform attributeName="transform" type="translate" values="-50 0; 412 0; 412 0" keyTimes="0; 0.22; 1" dur="6.5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <rect x="4.6" y="4.6" width="280.8" height="44.8" rx="13.4" fill="none" stroke="rgba(255,255,255,0.40)" stroke-width="1.2"/>
+  <path d="M 18 5.4 H 272" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1" stroke-linecap="round"/>
+
+  <g transform="translate(20, 19) scale(0.70)"><g fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M5 8h12v9a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8z"/><line x1="6" y1="4" x2="16" y2="4"/></g></g>
+  <text x="44" y="31.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#f8fafc">SUPPORT</text>
+  <text x="207.0" y="31.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.4" fill="#ffffff">SUPPORTKORI</text>
+</svg>

@@ -14,18 +14,23 @@
 > - **Mirrors:** [Codeberg (`smartworldarafath/WacOS`)](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket (`smartworldarafath/wacos`)](https://bitbucket.org/smartworldarafath/wacos)
 > - **Clone with code included:** `git clone --recurse-submodules https://github.com/smartworldarafath/WacOS.git`
 
-[![Stars](https://img.shields.io/github/stars/the-anonymous-vigilante/WacOS_2.0?style=flat&logo=github&label=Stars)](https://github.com/the-anonymous-vigilante/WacOS_2.0/stargazers)
-[![Forks](https://img.shields.io/github/forks/the-anonymous-vigilante/WacOS_2.0?style=flat&logo=github&label=Forks)](https://github.com/the-anonymous-vigilante/WacOS_2.0/network/members)
-[![Downloads](https://img.shields.io/github/downloads/the-anonymous-vigilante/WacOS_2.0/total?style=flat&label=Downloads&color=brightgreen)](https://github.com/the-anonymous-vigilante/WacOS_2.0/releases)
-[![Latest release](https://img.shields.io/github/v/release/the-anonymous-vigilante/WacOS_2.0?style=flat&label=Release)](https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest)
-[![Build](https://img.shields.io/github/actions/workflow/status/the-anonymous-vigilante/WacOS_2.0/build.yml?branch=main&style=flat&label=Build)](https://github.com/the-anonymous-vigilante/WacOS_2.0/actions/workflows/build.yml)
-![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?style=flat&logo=windows11&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-native-00599C?style=flat&logo=cplusplus&logoColor=white)
+<p align="center">
+  <a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-windows.svg"><img src="docs/badges/light/pill-windows.svg" alt="Windows 11" height="44"></picture></a>
+  <a href="#build"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-cpp.svg"><img src="docs/badges/light/pill-cpp.svg" alt="Native C++20" height="44"></picture></a>
+  <a href="#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-glass.svg"><img src="docs/badges/light/pill-glass.svg" alt="Liquid Glass" height="44"></picture></a>
+  <a href="#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-themes.svg"><img src="docs/badges/light/pill-themes.svg" alt="4 macOS Themes" height="44"></picture></a>
+  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-apps.svg"><img src="docs/badges/light/pill-apps.svg" alt="19+ Native Apps" height="44"></picture></a>
+  <a href="#siri-with-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-siri.svg"><img src="docs/badges/light/pill-siri.svg" alt="Siri with AI" height="44"></picture></a>
+  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="13 Languages" height="44"></picture></a>
+</p>
 
-[![View Source Code](https://img.shields.io/badge/SOURCE_CODE-WacOS_2.0-0A84FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/the-anonymous-vigilante/WacOS_2.0)
-[![Download WacOS](https://img.shields.io/badge/DOWNLOAD-WacOS_for_Windows_11-0A84FF?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest)
-[![Join the WacOS Discord](https://img.shields.io/badge/DISCORD-Join_us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/bDVydgSKPv)
-[![Buy me a coffee](https://img.shields.io/badge/BUY_ME_A_COFFEE-renzyx-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/renzyx)
+<p align="center">
+  <a href="https://github.com/the-anonymous-vigilante/WacOS_2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-source.svg"><img src="docs/badges/light/btn-source.svg" alt="Source Code WacOS 2.0" height="48"></picture></a>
+  <a href="https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-download.svg"><img src="docs/badges/light/btn-download.svg" alt="Download WacOS for Windows 11" height="48"></picture></a>
+  <a href="https://discord.gg/bDVydgSKPv"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-discord.svg"><img src="docs/badges/light/btn-discord.svg" alt="Join the WacOS Discord" height="48"></picture></a>
+  <a href="https://www.supportkori.com/arafathrahman"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-supportkori.svg"><img src="docs/badges/light/btn-supportkori.svg" alt="Support via SupportKori" height="48"></picture></a>
+  <a href="#support-the-project"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-redotpay.svg"><img src="docs/badges/light/btn-redotpay.svg" alt="Support via RedotPay 1965421414" height="48"></picture></a>
+</p>
 
 </div>
 
@@ -327,9 +332,29 @@ first install of build-18 or later needs one sign-out so the new title bar loade
 
 ## Support the project
 
-WacOS is free and made in my spare time. If you like it, a coffee helps a lot and keeps the updates coming ☕
+WacOS is free and maintained by **Arafath**. If you enjoy the project, supporting via **SupportKori** or **RedotPay** helps keep updates coming:
 
-<a href="https://buymeacoffee.com/renzyx"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"></a>
+<p>
+  <a href="https://www.supportkori.com/arafathrahman" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-supportkori.svg"><img src="docs/badges/light/btn-supportkori.svg" alt="Support via SupportKori" height="50"></picture></a>
+  <a href="#support-the-project"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-redotpay.svg"><img src="docs/badges/light/btn-redotpay.svg" alt="Support via RedotPay 1965421414" height="50"></picture></a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <h4><img src="docs/assets/supportkori.png" alt="SupportKori" height="24" /> SupportKori</h4>
+      <a href="https://www.supportkori.com/arafathrahman" target="_blank" rel="noopener noreferrer">
+        <img src="docs/assets/supportkori-qr.jpg" alt="SupportKori QR" width="180" />
+      </a><br/>
+      <sub>bKash · Nagad · Visa · Mastercard · AMEX<br/><a href="https://www.supportkori.com/arafathrahman">supportkori.com/arafathrahman</a></sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <h4><img src="docs/assets/redotpay.png" alt="RedotPay" height="24" /> RedotPay</h4>
+      <img src="docs/assets/redotpay-qr.jpg" alt="RedotPay QR" width="180" /><br/>
+      <sub>Account ID: <code>1965421414</code></sub>
+    </td>
+  </tr>
+</table>
 
 Starring the repository and sharing it also helps.
 
@@ -384,7 +409,7 @@ co-author credit. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-**WacOS is source-available, not open source.** Copyright (c) 2026 renzyxx, all rights reserved.
+**WacOS is source-available, not open source.** Copyright (c) 2026 Arafath, all rights reserved.
 See [LICENSE](LICENSE) for the full terms.
 
 - ✅ You can read the code, build it and run WacOS on your own PCs for personal use, and send pull requests.
