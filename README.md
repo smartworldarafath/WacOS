@@ -2,15 +2,16 @@
 
 <img src="docs/logo-256.png" alt="WacOS logo" width="128" height="128">
 
-# WacOS
+# WacOS — Native macOS Desktop Shell for Windows 11
 
-**macOS on top of Windows 11: menu bar, Dock, Finder, Spotlight, Control Center and Liquid Glass, in native C++.**
+**macOS on top of Windows 11: menu bar, Dock, Finder, Spotlight, Control Center, and Liquid Glass in native C++.**
 
 > [!IMPORTANT]
-> **Source Code & Releases Moved to [`the-anonymous-vigilante/WacOS_2.0`](https://github.com/the-anonymous-vigilante/WacOS_2.0)**  
-> All source code (`src/`), build scripts (`build.cmd`), tools (`tools/`), installer (`instalador/`), and icon packs (`icones/`) live in [**`https://github.com/the-anonymous-vigilante/WacOS_2.0`**](https://github.com/the-anonymous-vigilante/WacOS_2.0) (linked here via the [`WacOS_2.0`](./WacOS_2.0) submodule).
+> **Full Source Code & Releases:** [**`the-anonymous-vigilante/WacOS_2.0`**](https://github.com/the-anonymous-vigilante/WacOS_2.0)  
+> All C++ source code (`src/`), build scripts (`build.cmd`), tools (`tools/`), installer (`instalador/`), and icon packs (`icones/`) live in [**`https://github.com/the-anonymous-vigilante/WacOS_2.0`**](https://github.com/the-anonymous-vigilante/WacOS_2.0) (linked here via the [`WacOS_2.0`](./WacOS_2.0) submodule).
 >
-> - **View / Download Source Code:** https://github.com/the-anonymous-vigilante/WacOS_2.0
+> - **Browse Source Code:** https://github.com/the-anonymous-vigilante/WacOS_2.0
+> - **Mirrors:** [Codeberg (`smartworldarafath/WacOS`)](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket (`smartworldarafath/wacos`)](https://bitbucket.org/smartworldarafath/wacos)
 > - **Clone with code included:** `git clone --recurse-submodules https://github.com/smartworldarafath/WacOS.git`
 
 [![Stars](https://img.shields.io/github/stars/the-anonymous-vigilante/WacOS_2.0?style=flat&logo=github&label=Stars)](https://github.com/the-anonymous-vigilante/WacOS_2.0/stargazers)
@@ -36,10 +37,24 @@ macOS Sequoia look, or the classic **Mac OS X Leopard** (2007) Aqua look.
 Everything is native C++ (Win32, Direct2D, DirectComposition). No Electron, no web views. It uses about 750 MB of RAM
 and under 1% CPU on a 3440×1440 desktop.
 
+### Quick Facts
+
+| Specification | Details |
+|---|---|
+| **Operating System** | Windows 11 (22H2 or newer) |
+| **Architecture & Stack** | Native C++20 (`Win32`, `Direct2D`, `DirectWrite`, `DirectComposition`) — zero Electron/WebView |
+| **Included Themes** | macOS 27 Golden Gate, macOS Tahoe (Liquid Glass), macOS Sequoia, Mac OS X Leopard (Aqua) |
+| **Core Shell Components** | Menu bar, Dock, Finder, Spotlight, Control Center, Notification Center, Mission Control, Launchpad, Stage Manager, Quick Look, Dynamic Island, Mac title bars |
+| **Built-in Apps** | 19+ native apps (Finder, System Settings, Activity Monitor, Terminal, Calculator, Notes, Reminders, Calendar, TextEdit, Preview, Photos, Music, QuickTime Player, Clock, Weather, Contacts, Time Machine, Screenshot, Force Quit) |
+| **AI Integration** | Siri with AI (`Win+S`) + Notes Writing Tools (Gemini, OpenAI, Claude, Groq, OpenRouter, Mistral, DeepSeek, Grok, Ollama, LM Studio) |
+| **Resource Footprint** | ~750 MB RAM, <1% CPU at idle (3440×1440 benchmark) |
+| **UI Languages** | 13 languages |
+| **Source & Mirrors** | [GitHub (`WacOS_2.0`)](https://github.com/the-anonymous-vigilante/WacOS_2.0) · [Codeberg](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket](https://bitbucket.org/smartworldarafath/wacos) |
+
 https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 
 **Contents:** [Screenshots](#screenshots) · [Features](#features) · [Siri with AI](#siri-with-ai) · [Install](#install) · [Is it safe?](#is-it-safe) ·
-[Roadmap](#roadmap) · [Support the project](#support-the-project) · [Build](#build) · [License](#license)
+[FAQ](#frequently-asked-questions-faq) · [Roadmap](#roadmap) · [Support the project](#support-the-project) · [Build](#build) · [License](#license)
 
 ## Screenshots
 
@@ -189,7 +204,7 @@ Gemini and Groq have free plans that are enough to get started.
 
 ## Install
 
-1. Download the `WacOS-<date>.zip` from the [latest release](https://github.com/renzyxx/WacOS/releases/latest).
+1. Download the `WacOS-<date>.zip` from the [latest release](https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest).
 2. Extract it anywhere and open **`WacOSSetup.exe`**: one app that installs, updates, changes and uninstalls WacOS,
    in the style of the macOS Installer.
 
@@ -277,7 +292,7 @@ Fair question for anything that replaces your taskbar. You don't have to trust t
   build-12 package shows [1/66 on VirusTotal](https://www.virustotal.com/gui/file/310ab4f16824500a8d77225fef66a62e499c32d6d5484a8752b119b7f24e67f3),
   a single AI-based heuristic. The install scripts are plain PowerShell you can read: no inline C#, no hidden
   windows, and the updater checks the package's SHA-256 against the one GitHub publishes. If Microsoft Defender flags it on your PC, it's a false positive that has been
-  reported to Microsoft; please [open an issue](https://github.com/renzyxx/WacOS/issues) with the threat name.
+  reported to Microsoft; please [open an issue](https://github.com/the-anonymous-vigilante/WacOS_2.0/issues) with the threat name.
 
 ## Testing and stability
 
@@ -308,7 +323,7 @@ first install of build-18 or later needs one sign-out so the new title bar loade
 
 - **Dynamic Island**: more activities (inspired by [Atoll](https://github.com/Ebullioscopic/Atoll); no code copied).
 - **Signed releases**, so antivirus heuristics stop flagging the installer scripts.
-- Your idea? [Open an issue](https://github.com/renzyxx/WacOS/issues).
+- Your idea? [Open an issue](https://github.com/the-anonymous-vigilante/WacOS_2.0/issues).
 
 ## Support the project
 
@@ -388,6 +403,22 @@ CatmanFan, LuisYeah1234-hub, Isabella Lulamoon, __haeppy), itself based on the
 [ConsoleLogon](https://github.com/world-windows-federation/ConsoleLogon) decompilation. It is a separate program under
 **GPL-3.0**, not covered by the WacOS license; its source code (with the Mac-style changes) is attached to each release
 that includes it. Thank you to everyone who made it possible.
+
+## Frequently Asked Questions (FAQ)
+
+### What is WacOS?
+WacOS is a native C++ desktop shell for Windows 11 that recreates macOS on top of Windows—including the menu bar, Dock, Finder, Spotlight, Control Center, Notification Center, Mission Control, Launchpad, Stage Manager, Liquid Glass effects, macOS window title bars, Siri with AI, and 19+ built-in apps—without Electron or web views.
+
+### How does WacOS run without breaking Windows apps or games?
+WacOS runs in user space on top of the standard Windows 11 kernel and drivers. Its **Game Mode** automatically pauses heavy visual effects (glass blur, mouse effects, Hot Corners, indexing) when a game is active, and the title-bar DLL (`WacOSWindow.dll`) skips games and anti-cheat software.
+
+### Which macOS themes are included?
+You can switch between **macOS 27 Golden Gate**, **macOS Tahoe (Liquid Glass)**, **macOS Sequoia**, and **Mac OS X Leopard (2007 Aqua)** in System Settings > Appearance > Theme without changing your wallpaper.
+
+### Where is the full C++ source code hosted?
+All source code, build scripts, installer scripts, and icon packs live in [**`the-anonymous-vigilante/WacOS_2.0`**](https://github.com/the-anonymous-vigilante/WacOS_2.0) (linked via the [`WacOS_2.0`](./WacOS_2.0) submodule) and mirrored on [Codeberg](https://codeberg.org/smartworldarafath/WacOS) and [Bitbucket](https://bitbucket.org/smartworldarafath/wacos).
+
+See the full **[FAQ](docs/FAQ.md)**, **[Project Structure & Module Map](docs/PROJECT_STRUCTURE.md)**, and **[AI/LLM Index (`llms.txt`)](llms.txt)** for complete details.
 
 ## Note
 
