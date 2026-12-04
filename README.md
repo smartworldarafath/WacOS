@@ -10,6 +10,7 @@
 > **Full Source Code & Releases:** [**`the-anonymous-vigilante/WacOS_2.0`**](https://github.com/the-anonymous-vigilante/WacOS_2.0)  
 > All C++ source code (`src/`), build scripts (`build.cmd`), tools (`tools/`), installer (`instalador/`), and icon packs (`icones/`) live in [**`https://github.com/the-anonymous-vigilante/WacOS_2.0`**](https://github.com/the-anonymous-vigilante/WacOS_2.0) (linked here via the [`WacOS_2.0`](./WacOS_2.0) submodule).
 >
+> - **Project Website (Docs & SEO Showcase):** https://smartworldarafath.github.io/WacOS/
 > - **Browse Source Code:** https://github.com/the-anonymous-vigilante/WacOS_2.0
 > - **Mirrors:** [Codeberg (`smartworldarafath/WacOS`)](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket (`smartworldarafath/wacos`)](https://bitbucket.org/smartworldarafath/wacos)
 > - **Clone with code included:** `git clone --recurse-submodules https://github.com/smartworldarafath/WacOS.git`
@@ -54,7 +55,7 @@ and under 1% CPU on a 3440×1440 desktop.
 | **AI Integration** | Siri with AI (`Win+S`) + Notes Writing Tools (Gemini, OpenAI, Claude, Groq, OpenRouter, Mistral, DeepSeek, Grok, Ollama, LM Studio) |
 | **Resource Footprint** | ~750 MB RAM, <1% CPU at idle (3440×1440 benchmark) |
 | **UI Languages** | 13 languages |
-| **Source & Mirrors** | [GitHub (`WacOS_2.0`)](https://github.com/the-anonymous-vigilante/WacOS_2.0) · [Codeberg](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket](https://bitbucket.org/smartworldarafath/wacos) |
+| **Source & Mirrors** | [Project Website](https://smartworldarafath.github.io/WacOS/) · [GitHub (`WacOS_2.0`)](https://github.com/the-anonymous-vigilante/WacOS_2.0) · [Codeberg](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket](https://bitbucket.org/smartworldarafath/wacos) |
 
 https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WacOS — Native macOS Desktop Shell for Windows 11 (Liquid Glass, Dock &amp; Finder)</title>
+  <meta name="description" content="WacOS is a native C++ macOS desktop shell for Windows 11 featuring Liquid Glass, Menu Bar, Dock, Finder, Spotlight, Control Center, Siri AI, and 19+ built-in apps." />
+  <meta name="keywords" content="WacOS, macOS on Windows 11, macOS desktop shell Windows 11, Windows 11 macOS theme, Liquid Glass Windows 11, macOS Tahoe Windows 11, macOS Sequoia Windows 11, Mac OS X Leopard Windows 11, Finder for Windows 11, Spotlight Windows 11, smartworldarafath WacOS" />
+  <meta name="author" content="Arafath (smartworldarafath)" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://smartworldarafath.github.io/WacOS/" />
+  <link rel="icon" type="image/png" href="https://smartworldarafath.github.io/WacOS/logo-256.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="WacOS by Arafath" />
+  <meta property="og:title" content="WacOS — Native macOS Desktop Shell for Windows 11" />
+  <meta property="og:description" content="Menu bar, Dock, Finder, Spotlight, Control Center, Liquid Glass, Siri with AI, and 19+ native C++ apps on Windows 11 — zero Electron." />
+  <meta property="og:url" content="https://smartworldarafath.github.io/WacOS/" />
+  <meta property="og:image" content="https://smartworldarafath.github.io/WacOS/screenshots/golden-gate-desktop.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WacOS — Native macOS Desktop Shell for Windows 11" />
+  <meta name="twitter:description" content="Native C++20 macOS desktop experience on Windows 11 with Liquid Glass, Finder, Spotlight, Dock, and 4 classic-to-modern themes." />
+  <meta name="twitter:image" content="https://smartworldarafath.github.io/WacOS/screenshots/golden-gate-desktop.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "WacOS",
+        "alternateName": ["WacOS for Windows 11", "macOS on Windows 11", "WacOS Desktop Shell"],
+        "operatingSystem": "Windows 11 (22H2 or newer)",
+        "applicationCategory": "DesktopEnhancementApplication",
+        "url": "https://github.com/smartworldarafath/WacOS",
+        "sameAs": [
+          "https://github.com/the-anonymous-vigilante/WacOS_2.0",
+          "https://codeberg.org/smartworldarafath/WacOS",
+          "https://bitbucket.org/smartworldarafath/wacos"
+        ],
+        "downloadUrl": "https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest",
+        "image": "https://smartworldarafath.github.io/WacOS/screenshots/golden-gate-desktop.png",
+        "description": "Native C++20 (Win32, Direct2D, DirectComposition) macOS desktop shell for Windows 11 with menu bar, Dock, Finder, Spotlight, Control Center, Notification Center, Mission Control, Launchpad, Stage Manager, Liquid Glass, Siri with AI, and 19+ built-in apps.",
+        "author": {
+          "@type": "Person",
+          "name": "Arafath",
+          "url": "https://github.com/smartworldarafath"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Native C++20 Win32, Direct2D, and DirectComposition architecture without Electron",
+          "4 Themes: macOS 27 Golden Gate, macOS Tahoe Liquid Glass, macOS Sequoia, and Mac OS X Leopard",
+          "Menu bar, Dock with magnification & Genie minimize, Finder, Spotlight, Control Center, Mission Control, Stage Manager",
+          "19+ built-in native apps including Settings, Activity Monitor, Terminal, Notes, Music, QuickTime, Preview, and Photos",
+          "Siri with AI (Win+S) supporting Gemini, OpenAI, Claude, Groq, Ollama, and LM Studio",
+          "Game Mode and anti-cheat exclusions for Windows games"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Arafath (smartworldarafath)",
+            "item": "https://github.com/smartworldarafath"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "WacOS GitHub",
+            "item": "https://github.com/smartworldarafath/WacOS"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "WacOS Website",
+            "item": "https://smartworldarafath.github.io/WacOS/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is WacOS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WacOS is a native C++ desktop shell for Windows 11 that recreates macOS on top of Windows—including the menu bar, Dock, Finder, Spotlight, Control Center, Notification Center, Mission Control, Launchpad, Stage Manager, Liquid Glass effects, macOS window title bars, Siri with AI, and 19+ built-in apps—without Electron or web views."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is WacOS different from Electron or web-based Windows themes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WacOS is built in native C++20 using Win32, Direct2D, DirectWrite, and DirectComposition. It uses no Electron and no web views, consuming around 750 MB of RAM total and under 1% CPU at idle on a 3440x1440 desktop."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which macOS themes are included in WacOS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WacOS includes four themes: macOS 27 Golden Gate, macOS Tahoe (Liquid Glass), macOS Sequoia, and Mac OS X Leopard (2007 Aqua)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does WacOS interfere with PC games or anti-cheat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WacOS includes Game Mode to pause heavy visual effects while a game is in the foreground, and its title-bar DLL checks executable paths, engines, and anti-cheat files to skip games and launchers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is the full WacOS source code hosted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The main hub is https://github.com/smartworldarafath/WacOS, and the full C++20 source code repository is hosted at https://github.com/the-anonymous-vigilante/WacOS_2.0 with mirrors on Codeberg and Bitbucket."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: rgba(255, 255, 255, 0.06);
+      --surface-strong: rgba(255, 255, 255, 0.10);
+      --border: rgba(255, 255, 255, 0.16);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-2: #0a84ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(1100px 540px at 15% -5%, rgba(10, 132, 255, 0.24), transparent 60%),
+        radial-gradient(900px 480px at 85% 0%, rgba(168, 85, 247, 0.20), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { text-align: center; margin-bottom: 44px; }
+    .logo { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.02em; margin: 18px 0 12px; }
+    .lead { max-width: 760px; margin: 0 auto 24px; color: var(--muted); font-size: 1.08rem; }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 22px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 20px; border-radius: 14px; text-decoration: none; font-weight: 600;
+      border: 1px solid var(--border); color: var(--text);
+      background: linear-gradient(180deg, rgba(255,255,255,0.14), rgba(255,255,255,0.05));
+      backdrop-filter: blur(14px);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border-color: rgba(255,255,255,0.35);
+      color: #ffffff;
+    }
+    .glass {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(18px);
+    }
+    .hero-img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--border); display: block; }
+    h2 { font-size: 1.45rem; margin: 0 0 14px; letter-spacing: -0.01em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card { background: var(--surface-strong); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; color: #ffffff; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.96rem; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.10); }
+    th { color: #ffffff; width: 220px; }
+    td { color: var(--muted); }
+    details { border-bottom: 1px solid rgba(255,255,255,0.10); padding: 12px 0; }
+    summary { cursor: pointer; font-weight: 600; color: #ffffff; }
+    details p { margin: 8px 0 0; color: var(--muted); }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 36px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <img class="logo" src="logo-256.png" alt="WacOS Logo" width="96" height="96" />
+      <h1>WacOS — Native macOS Desktop Shell for Windows 11</h1>
+      <p class="lead">
+        Run a complete macOS desktop experience on top of Windows 11 in native C++20 (Win32, Direct2D, DirectComposition):
+        menu bar, Dock, Finder, Spotlight, Control Center, Liquid Glass, Siri with AI, and 19+ built-in apps — with zero Electron.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/smartworldarafath/WacOS">GitHub Hub (smartworldarafath/WacOS)</a>
+        <a class="btn" href="https://github.com/the-anonymous-vigilante/WacOS_2.0">Full C++ Source Code (WacOS 2.0)</a>
+        <a class="btn" href="https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest">Latest Release</a>
+        <a class="btn" href="https://www.supportkori.com/arafathrahman">Support via SupportKori</a>
+      </div>
+      <img class="hero-img" src="screenshots/golden-gate-desktop.png" alt="WacOS desktop on Windows 11 with Liquid Glass menu bar, Dock, and macOS 27 Golden Gate theme" width="1280" height="720" />
+    </header>
+
+    <section class="glass" aria-labelledby="specs-title">
+      <h2 id="specs-title">Quick Facts &amp; Technical Specifications</h2>
+      <table>
+        <tbody>
+          <tr><th>Platform</th><td>Windows 11 (22H2 or newer)</td></tr>
+          <tr><th>Engine</th><td>Native C++20 (Win32, Direct2D, DirectWrite, DirectComposition) — no Electron or WebView</td></tr>
+          <tr><th>Themes</th><td>macOS 27 Golden Gate, macOS Tahoe (Liquid Glass), macOS Sequoia, Mac OS X Leopard (Aqua)</td></tr>
+          <tr><th>Built-in Apps</th><td>Finder, System Settings, Activity Monitor, Terminal, Calculator, Notes, Reminders, Calendar, TextEdit, Preview, Photos, Music, QuickTime Player, Clock, Weather, Contacts, Time Machine, Screenshot, Force Quit</td></tr>
+          <tr><th>Performance</th><td>~750 MB RAM, under 1% CPU at idle (3440×1440 benchmark)</td></tr>
+          <tr><th>Languages</th><td>13 UI languages supported</td></tr>
+          <tr><th>Mirrors</th><td><a href="https://github.com/the-anonymous-vigilante/WacOS_2.0">GitHub (WacOS_2.0)</a> · <a href="https://codeberg.org/smartworldarafath/WacOS">Codeberg</a> · <a href="https://bitbucket.org/smartworldarafath/wacos">Bitbucket</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="glass" aria-labelledby="themes-title">
+      <h2 id="themes-title">Four Complete macOS Themes on Windows 11</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>macOS 27 Golden Gate</h3>
+          <p>Frosted Liquid Glass across windows, menus, and Dock with unified toolbars and Golden Gate icons.</p>
+        </article>
+        <article class="card">
+          <h3>macOS Tahoe (Liquid Glass)</h3>
+          <p>Clear Liquid Glass with real-time refraction, chromatic aberration, and live window backdrop blur.</p>
+        </article>
+        <article class="card">
+          <h3>macOS Sequoia</h3>
+          <p>Clean macOS 15 shell styling with Launchpad, Control Center, and Sequoia wallpapers.</p>
+        </article>
+        <article class="card">
+          <h3>Mac OS X Leopard</h3>
+          <p>Classic 2007 Aqua shelf Dock, gel buttons, brushed-metal windows, Cover Flow in Finder, and Leopard cursor.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="glass" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently Asked Questions (FAQ)</h2>
+      <details open>
+        <summary>What is WacOS?</summary>
+        <p>WacOS is a native C++ desktop shell for Windows 11 that recreates macOS on top of Windows—including the menu bar, Dock, Finder, Spotlight, Control Center, Notification Center, Mission Control, Launchpad, Stage Manager, Liquid Glass effects, macOS window title bars, Siri with AI, and 19+ built-in apps—without Electron or web views.</p>
+      </details>
+      <details>
+        <summary>How is WacOS different from Electron or web-based Windows themes?</summary>
+        <p>WacOS is built in native C++20 using Win32, Direct2D, DirectWrite, and DirectComposition. It uses roughly 750 MB RAM total and under 1% CPU at idle on a 3440×1440 display.</p>
+      </details>
+      <details>
+        <summary>Does WacOS interfere with PC games or anti-cheat?</summary>
+        <p>WacOS includes Game Mode to suspend expensive visual effects while gaming, and its title-bar DLL checks executable folders, engines, and anti-cheat files to skip games and launchers.</p>
+      </details>
+      <details>
+        <summary>Where can I view the full source code and docs?</summary>
+        <p>Browse the <a href="https://github.com/smartworldarafath/WacOS">GitHub hub</a>, the <a href="https://github.com/the-anonymous-vigilante/WacOS_2.0">WacOS_2.0 source repository</a>, <a href="FAQ.md">FAQ.md</a>, <a href="PROJECT_STRUCTURE.md">PROJECT_STRUCTURE.md</a>, and <a href="llms.txt">llms.txt</a>.</p>
+      </details>
+    </section>
+
+    <footer>
+      Maintained by <a href="https://github.com/smartworldarafath">Arafath (smartworldarafath)</a> ·
+      <a href="https://www.supportkori.com/arafathrahman">SupportKori</a> ·
+      RedotPay ID: <code>1965421414</code> ·
+      <a href="sitemap.xml">sitemap.xml</a> · <a href="llms.txt">llms.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
