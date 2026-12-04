@@ -1,0 +1,3 @@
+[submodule "WacOS_2.0"]
+	path = WacOS_2.0
+	url = https://github.com/the-anonymous-vigilante/WacOS_2.0.git
