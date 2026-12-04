@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="54" viewBox="0 0 262 54" role="img" aria-label="BITBUCKET MIRROR">
+  <defs>
+    <clipPath id="bclip_bitbucket_light">
+      <rect x="4" y="4" width="254" height="46" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="bleft_bitbucket_light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#374151" stop-opacity="0.86"/><stop offset="100%" stop-color="#1f2937" stop-opacity="0.93"/>
+    </linearGradient>
+    <linearGradient id="bright_bitbucket_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#2684ff"/>
+      <stop offset="100%" stop-color="#0052cc"/>
+    </linearGradient>
+    <linearGradient id="bbevel_bitbucket_light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="bshim_bitbucket_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="bglow_bitbucket_light" x="-12%" y="-20%" width="124%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#2684ff" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="254" height="46" rx="14" fill="#000000" opacity="0.22" filter="url(#bglow_bitbucket_light)"/>
+
+  <g clip-path="url(#bclip_bitbucket_light)">
+    <rect x="4" y="4" width="138" height="46" fill="url(#bleft_bitbucket_light)"/>
+    <rect x="142" y="4" width="116" height="46" fill="url(#bright_bitbucket_light)"/>
+    <rect x="4" y="4" width="254" height="46" fill="url(#bbevel_bitbucket_light)"/>
+    <line x1="142" y1="4" x2="142" y2="50" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+    <polygon points="-50,0 10,0 -12,54 -72,54" fill="url(#bshim_bitbucket_light)">
+      <animateTransform attributeName="transform" type="translate" values="-50 0; 384 0; 384 0" keyTimes="0; 0.22; 1" dur="6.5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <rect x="4.6" y="4.6" width="252.8" height="44.8" rx="13.4" fill="none" stroke="rgba(255,255,255,0.68)" stroke-width="1.2"/>
+  <path d="M 18 5.4 H 244" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1" stroke-linecap="round"/>
+
+  <g transform="translate(20, 19) scale(0.70)"><path fill="#FFFFFF" d="M2.65 3A1 1 0 0 0 1.67 4.16l2.73 16.56A1.4 1.4 0 0 0 5.77 22h12.66a1 1 0 0 0 .98-.84l2.73-17A1 1 0 0 0 21.15 3H2.65zm11.2 12.6H10.1l-1.02-5.3h5.79l-1.02 5.3z"/></g>
+  <text x="44" y="31.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#f8fafc">BITBUCKET</text>
+  <text x="200.0" y="31.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.4" fill="#ffffff">MIRROR</text>
+</svg>

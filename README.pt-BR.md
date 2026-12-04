@@ -25,6 +25,8 @@
 
 <p align="center">
   <a href="https://github.com/the-anonymous-vigilante/WacOS_2.0"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-source.svg"><img src="docs/badges/light/btn-source.svg" alt="Código-fonte WacOS 2.0" height="48"></picture></a>
+  <a href="https://codeberg.org/smartworldarafath/WacOS"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-codeberg.svg"><img src="docs/badges/light/btn-codeberg.svg" alt="Espelho Codeberg smartworldarafath/WacOS" height="48"></picture></a>
+  <a href="https://bitbucket.org/smartworldarafath/wacos"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-bitbucket.svg"><img src="docs/badges/light/btn-bitbucket.svg" alt="Espelho Bitbucket smartworldarafath/wacos" height="48"></picture></a>
   <a href="https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-download.svg"><img src="docs/badges/light/btn-download.svg" alt="Baixar WacOS para Windows 11" height="48"></picture></a>
   <a href="https://discord.gg/bDVydgSKPv"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-discord.svg"><img src="docs/badges/light/btn-discord.svg" alt="Discord do WacOS" height="48"></picture></a>
   <a href="https://www.supportkori.com/arafathrahman"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-supportkori.svg"><img src="docs/badges/light/btn-supportkori.svg" alt="Apoiar via SupportKori" height="48"></picture></a>
