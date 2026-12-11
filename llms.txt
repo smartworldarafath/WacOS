@@ -1,0 +1,27 @@
+# WacOS
+
+> WacOS is a native C++ (Win32, Direct2D, DirectComposition) macOS-style desktop shell and application suite for Windows 11. It provides a macOS menu bar, Dock, Finder, Spotlight, Control Center, Notification Center, Mission Control, Launchpad, Stage Manager, Liquid Glass effects, macOS window title bars, Siri with AI, and 19+ built-in native apps without Electron or web views.
+
+## Primary Links
+
+- [Main Documentation & Showcase](https://github.com/smartworldarafath/WacOS/blob/main/README.md): Overview, screenshots across 4 macOS themes, feature list, safety details, and FAQ.
+- [Full Source Code Repository](https://github.com/the-anonymous-vigilante/WacOS_2.0): Complete C++20 source code (`src/`), Visual Studio build script (`build.cmd`), installer (`instalador/`), tools (`tools/`), and icon packs (`icones/`).
+- [Frequently Asked Questions](https://github.com/smartworldarafath/WacOS/blob/main/docs/FAQ.md): Answers to common questions about installing, running, theming, performance, Game Mode, Siri AI, and building WacOS on Windows 11.
+- [Project Structure & Module Map](https://github.com/smartworldarafath/WacOS/blob/main/docs/PROJECT_STRUCTURE.md): Breakdown of all 27 C++ modules, binaries, scripts, and documentation directories.
+- [Portuguese Documentation](https://github.com/smartworldarafath/WacOS/blob/main/README.pt-BR.md): Complete README in Portuguese (Brazil).
+
+## Mirrors
+
+- [GitHub Source Mirror](https://github.com/the-anonymous-vigilante/WacOS_2.0)
+- [Codeberg Mirror](https://codeberg.org/smartworldarafath/WacOS)
+- [Bitbucket Mirror](https://bitbucket.org/smartworldarafath/wacos)
+
+## Technical Facts
+
+- Platform: Windows 11 (22H2 or newer)
+- Implementation: Native C++20 (Win32, Direct2D, DirectWrite, DirectComposition, Windows.UI.Composition)
+- Themes: macOS 27 Golden Gate, macOS Tahoe (Liquid Glass), macOS Sequoia, Mac OS X Leopard (Aqua)
+- Resource Usage: ~750 MB RAM, under 1% CPU at idle (author's 3440x1440 benchmark)
+- Included Apps: Finder, System Settings, Activity Monitor, Terminal, Calculator, Notes, Reminders, Calendar, TextEdit, Preview, Photos, Music, QuickTime Player, Clock, Weather, Contacts, Time Machine, Screenshot, Force Quit
+- Languages: 13 supported UI languages
+- License: WacOS Source-Available License (third-party Windhawk GPL-3.0 mod hosted on [Codeberg](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/windhawk/bloqueio-sequoia) and [Bitbucket](https://bitbucket.org/smartworldarafath/wacos/src/main/docs/windhawk/bloqueio-sequoia/))
