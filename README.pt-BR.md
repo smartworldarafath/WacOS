@@ -1,6 +1,6 @@
  <div align="center">
 
-<a href="https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/logo-256.png"><img src="https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/logo-256.png" alt="Logo do WacOS" width="128" height="128"></a>
+<img src="docs/assets/wacos-logo.jpg" alt="Logo do WacOS" width="140" height="140">
 
 # WacOS
 
