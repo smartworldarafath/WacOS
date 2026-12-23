@@ -20,7 +20,7 @@
   <a href="#capturas-de-tela"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-themes.svg"><img src="docs/badges/light/pill-themes.svg" alt="4 macOS Themes" height="44"></picture></a>
   <a href="#recursos"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-apps.svg"><img src="docs/badges/light/pill-apps.svg" alt="19+ Native Apps" height="44"></picture></a>
   <a href="#siri-com-ia"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-siri.svg"><img src="docs/badges/light/pill-siri.svg" alt="Siri with AI" height="44"></picture></a>
-  <a href="#recursos"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="13 Languages" height="44"></picture></a>
+  <a href="#recursos"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="15 Languages" height="44"></picture></a>
 </p>
 
 <p align="center">
@@ -134,7 +134,7 @@ O visual Aqua de 2007, desenhado do zero (sem reutilizar elementos dos temas mod
 - **Estilos de ícones** (Padrão, Escuro, Transparente e Colorido), cores de destaque e aparência clara e escura.
 - **Personalização da área de trabalho** (tamanho dos ícones, espaçamento da grade, tamanho do texto e widgets), **notificações** (duração dos banners e widgets da Central de Notificações) e **barra de menus** (exibi-la em todos os monitores ou somente no principal).
 - **Calendário** com feriados do seu país e início da semana na segunda-feira ou no domingo, **Clima** com qualquer cidade como localização e **Relógio** com cidades personalizadas e alarmes.
-- **12 idiomas**: inglês (padrão), português, espanhol, francês, alemão, italiano, japonês, chinês, coreano, russo, polonês e turco (Ajustes do Sistema > Geral > Idioma). As datas também seguem o idioma selecionado.
+- **15 idiomas**: inglês (padrão), português, espanhol, francês, alemão, italiano, japonês, chinês simplificado, chinês tradicional (Taiwan), coreano, russo, polonês, turco, vietnamita e árabe (Ajustes do Sistema > Geral > Idioma). As datas também seguem o idioma selecionado.
 
 ## Siri com IA
 
