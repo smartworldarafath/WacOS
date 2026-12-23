@@ -69,13 +69,13 @@ https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 
 以 Apple 的 macOS 27 畫面為靈感：視窗、選單與 Dock 採用霧面 Liquid Glass、整合式工具列與 Golden Gate 圖示。
 
-[![Golden Gate 主題的 WacOS 桌面](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/golden-gate-desktop.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-desktop.png)
+[![Golden Gate 主題的 WacOS 桌面](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/golden-gate-desktop.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-desktop.png)
 
 | | |
 |---|---|
-| [![Golden Gate 的 Finder](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/golden-gate-finder.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-finder.png) **Finder** | [![Golden Gate 的系統設定](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/golden-gate-system-settings.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-system-settings.png) **系統設定** > 外觀 |
-| [![Golden Gate 的備忘錄](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/golden-gate-notes.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-notes.png) **備忘錄** | [![Golden Gate 的行事曆](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/golden-gate-calendar.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-calendar.png) **行事曆** |
-| [![Golden Gate 的 Quick Look](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/golden-gate-quick-look.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-quick-look.png) **快速查看** | [![Golden Gate 的活動監視器](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/golden-gate-activity-monitor.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-activity-monitor.png) **活動監視器** |
+| [![Golden Gate 的 Finder](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/golden-gate-finder.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-finder.png) **Finder** | [![Golden Gate 的系統設定](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/golden-gate-system-settings.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-system-settings.png) **系統設定** > 外觀 |
+| [![Golden Gate 的備忘錄](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/golden-gate-notes.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-notes.png) **備忘錄** | [![Golden Gate 的行事曆](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/golden-gate-calendar.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-calendar.png) **行事曆** |
+| [![Golden Gate 的 Quick Look](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/golden-gate-quick-look.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-quick-look.png) **快速查看** | [![Golden Gate 的活動監視器](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/golden-gate-activity-monitor.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/golden-gate-activity-monitor.png) **活動監視器** |
 
 此主題也加入 QuickTime Player 霧面標題列、桌面圖示顯示選項、桌面選單中的「編輯小工具…」、點選 Dock 旁空白區顯示桌面、由 Shell 處理 `Win+D`、點選群組通知以開啟，以及在動態桌布上更平順的玻璃效果。
 
@@ -83,45 +83,45 @@ https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 
 玻璃會即時呈現背後畫面的折射、色差與不同主題的霧面效果。
 
-[![視窗從 Dock 後方移動](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/liquid-glass-dock.gif)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/liquid-glass-dock.gif)
+[![視窗從 Dock 後方移動](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/liquid-glass-dock.gif)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/liquid-glass-dock.gif)
 
 | | |
 |---|---|
-| [![在移動畫面上顯示應用程式切換器](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/liquid-glass-alt-tab.gif)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/liquid-glass-alt-tab.gif) **應用程式切換器**（`Alt+Tab`） | [![移動畫面上的控制中心](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/liquid-glass-control-center.gif)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/liquid-glass-control-center.gif) **控制中心** |
+| [![在移動畫面上顯示應用程式切換器](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/liquid-glass-alt-tab.gif)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/liquid-glass-alt-tab.gif) **應用程式切換器**（`Alt+Tab`） | [![移動畫面上的控制中心](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/liquid-glass-control-center.gif)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/liquid-glass-control-center.gif) **控制中心** |
 
 ### 2. macOS Tahoe（Liquid Glass）
 
 以 macOS 26 為靈感，呈現清透的 Liquid Glass，包含即時折射與色差。
 
-[![Tahoe 主題的 WacOS 桌面](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/desktop.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/desktop.png)
+[![Tahoe 主題的 WacOS 桌面](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/desktop.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/desktop.png)
 
 | | |
 |---|---|
-| [![Liquid Glass 控制中心](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/control-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/control-center.png) **控制中心**，含即時折射與色差 | [![通知中心](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/notification-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/notification-center.png) **通知中心**與小工具 |
-| [![Spotlight](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/spotlight.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/spotlight.png) **Spotlight** | [![Finder](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/finder.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/finder.png) **Finder** |
-| [![系統設定](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/system-settings.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/system-settings.png) **系統設定** | [![活動監視器](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/activity-monitor.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/activity-monitor.png) **活動監視器** |
+| [![Liquid Glass 控制中心](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/control-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/control-center.png) **控制中心**，含即時折射與色差 | [![通知中心](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/notification-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/notification-center.png) **通知中心**與小工具 |
+| [![Spotlight](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/spotlight.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/spotlight.png) **Spotlight** | [![Finder](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/finder.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/finder.png) **Finder** |
+| [![系統設定](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/system-settings.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/system-settings.png) **系統設定** | [![活動監視器](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/activity-monitor.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/activity-monitor.png) **活動監視器** |
 
 ### 3. macOS Sequoia
 
 同一套桌面介面，也可切換為 macOS 15 的外觀。
 
-[![Sequoia 主題的 WacOS 桌面](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/sequoia-desktop.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-desktop.png)
+[![Sequoia 主題的 WacOS 桌面](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/sequoia-desktop.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-desktop.png)
 
 | | |
 |---|---|
-| [![Sequoia 的控制中心](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/sequoia-control-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-control-center.png) **控制中心** | [![Sequoia 的通知中心](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/sequoia-notification-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-notification-center.png) **通知中心** |
-| [![Launchpad](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/sequoia-launchpad.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-launchpad.png) **Launchpad** | [![Sequoia 的 Spotlight](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/sequoia-spotlight.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-spotlight.png) **Spotlight** |
+| [![Sequoia 的控制中心](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/sequoia-control-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-control-center.png) **控制中心** | [![Sequoia 的通知中心](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/sequoia-notification-center.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-notification-center.png) **通知中心** |
+| [![Launchpad](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/sequoia-launchpad.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-launchpad.png) **Launchpad** | [![Sequoia 的 Spotlight](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/sequoia-spotlight.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/sequoia-spotlight.png) **Spotlight** |
 
 ### 4. Mac OS X Leopard
 
 以 2007 年 Aqua 風格重新繪製：帶反射效果的亮面 3D Dock、半透明選單列、膠質按鈕、拉絲金屬視窗、Finder Cover Flow、System Preferences、深色 HUD 風格的快速查看、Dashboard、Spaces、Time Machine 與 Leopard 游標。
 
-[![Leopard 主題的 Dock](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/leopard-dock.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-dock.png)
+[![Leopard 主題的 Dock](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-dock.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-dock.png)
 
 | | |
 |---|---|
-| [![Leopard 的 Finder 與 Cover Flow](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/leopard-finder.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-finder.png) **Finder** 與 Cover Flow | [![Leopard 的系統偏好設定](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/leopard-system-preferences.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-system-preferences.png) **系統偏好設定** |
-| [![Leopard 的快速查看](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/leopard-quick-look.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-quick-look.png) **快速查看** HUD | [![關於這台 Mac](https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/leopard-about.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-about.png) **關於這台 Mac**與電腦實際規格 |
+| [![Leopard 的 Finder 與 Cover Flow](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-finder.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-finder.png) **Finder** 與 Cover Flow | [![Leopard 的系統偏好設定](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-system-preferences.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-system-preferences.png) **系統偏好設定** |
+| [![Leopard 的快速查看](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-quick-look.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-quick-look.png) **快速查看** HUD | [![關於這台 Mac](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-about.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-about.png) **關於這台 Mac**與電腦實際規格 |
 
 <a id="features"></a>
 
@@ -154,7 +154,7 @@ https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 
 WacOS 中的 **Siri** 能透過你選擇的 AI 服務回答問題。回答會在畫面頂端的玻璃面板中逐字顯示；Siri 思考時，面板周圍會出現 Apple Intelligence 光暈效果。
 
-<p align="center"><a href="https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/siri-demo.gif"><img src="https://codeberg.org/smartworldarafath/WacOS/raw/branch/main/docs/screenshots/siri-demo.gif" alt="WacOS 中的 Siri 正在回答問題" width="600"></a></p>
+<p align="center"><a href="https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/siri-demo.gif"><img src="https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/siri-demo.gif" alt="WacOS 中的 Siri 正在回答問題" width="600"></a></p>
 
 - **隨處提問：**按 `Win+S`、按一下選單列中的 Siri 圖示，或在 Spotlight 輸入問題並選擇「詢問 Siri」。收到回答後可直接輸入下一個問題。
 - **語音提問：**按一下麥克風並說話。聽寫使用 Windows 內建語音辨識，並依 WacOS 介面語言運作。
