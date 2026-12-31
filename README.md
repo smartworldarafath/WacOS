@@ -13,7 +13,7 @@
   <a href="#-screenshots-gallery"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-themes.svg"><img src="docs/badges/light/pill-themes.svg" alt="5 macOS Themes" height="44"></picture></a>
   <a href="#-features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-apps.svg"><img src="docs/badges/light/pill-apps.svg" alt="22+ Native Apps" height="44"></picture></a>
   <a href="#-siri-with-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-siri.svg"><img src="docs/badges/light/pill-siri.svg" alt="Siri with AI" height="44"></picture></a>
-  <a href="#-features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="15 Languages" height="44"></picture></a>
+  <a href="#-features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="16 Languages" height="44"></picture></a>
 </p>
 
 <p align="center">
@@ -70,7 +70,7 @@ Everything is built in **Native Rust** (`Win32`, `Direct2D`, `Direct3D 11`, `Dir
 | **Included Themes (5)** | `macOS 27 Golden Gate` · `macOS Tahoe` · `macOS Sequoia` · `Mac OS X Leopard` · `System 1 (1984)` |
 | **Built-in Apps (22+)** | `Finder` · `System Settings` · `Activity Monitor` · `Terminal` · `Calculator` · `Notes` · `Reminders` · `Calendar` · `TextEdit` · `Preview` · `Photos` · `Photo Booth` · `Maps` · `App Store` · `Archive Utility` · `Music` · `QuickTime Player` · `Clock` · `Weather` · `Contacts` · `Time Machine` · `Screenshot` · `Force Quit` |
 | **AI Integration** | **Siri with AI** (`Win+S`) & **Notes Writing Tools** — Gemini, OpenAI, Claude, Groq, OpenRouter, Mistral, DeepSeek, Grok, Ollama & LM Studio |
-| **UI Languages** | `15` languages (`English`, `Portuguese`, `Spanish`, `French`, `German`, `Italian`, `Japanese`, `Chinese`, `Korean`, `Russian`, `Polish`, `Turkish`, `Vietnamese`) |
+| **UI Languages** | `16` languages (`English`, `Portuguese`, `Spanish`, `French`, `German`, `Italian`, `Japanese`, `Chinese`, `Korean`, `Russian`, `Polish`, `Slovak`, `Turkish`, `Vietnamese`, `Arabic`) |
 
 **Contents:** [Screenshots](#-screenshots-gallery) · [What's New](#-whats-new-in-build-72) · [Features](#-features) · [Siri with AI](#-siri-with-ai) · [Install](#-install) · [Updates](#-updates) · [Is It Safe?](#-is-it-safe) · [Testing & Stability](#-testing-and-stability) · [Roadmap](#-roadmap) · [Performance](#-performance) · [Contributing](#-contributing) · [Support](#-support-the-project) · [FAQ](#-frequently-asked-questions-faq) · [Source & Mirrors](#-source-code-mirrors--build) · [License](#-license)
 
@@ -186,7 +186,7 @@ The 2007 Aqua look, drawn from scratch (nothing reused from the modern themes): 
 - **Icon styles** (`Default`, `Dark`, `Clear`, `Tinted`), accent colors, light and dark appearance.
 - **Customize the desktop** (icon size, grid spacing, text size, widgets), **notifications** (banner duration, Notification Center widgets), and the **menu bar** (show it on every display or only the main one).
 - **Calendar** with your country's holidays and Monday/Sunday start, **Weather** with any city as your location, and **Clock** with custom cities and alarms.
-- **15 languages:** English (default), Portuguese, Spanish, French, German, Italian, Japanese, Simplified Chinese, Traditional Chinese (Taiwan), Korean, Russian, Polish, Turkish, Vietnamese, and Arabic (**System Settings → General → Language**). Dates follow the language too.
+- **16 languages:** English (default), Portuguese, Spanish, French, German, Italian, Japanese, Simplified Chinese, Traditional Chinese (Taiwan), Korean, Russian, Polish, Slovak, Turkish, Vietnamese, and Arabic (**System Settings → General → Language**). Dates follow the language too.
 
 ---
 

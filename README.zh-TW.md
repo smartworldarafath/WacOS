@@ -4,7 +4,7 @@
 
 # WacOS — Windows 11 上的 macOS 風格桌面介面
 
-**在 Windows 11 上帶來 macOS 桌面體驗：選單列、Dock、Finder、Spotlight、控制中心，以及 Liquid Glass。**
+**以原生 Rust 在 Windows 11 上打造 macOS 風格桌面：選單列、Dock、Finder、Spotlight、控制中心、Siri 與 Liquid Glass。**
 
 > [!IMPORTANT]
 > **完整原始碼與版本下載：**[**`the-anonymous-vigilante/WacOS_2.0`**](https://github.com/the-anonymous-vigilante/WacOS_2.0)  
@@ -19,10 +19,10 @@
   <a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-windows.svg"><img src="docs/badges/light/pill-windows.svg" alt="Windows 11" height="44"></picture></a>
   <a href="#build"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-cpp.svg"><img src="docs/badges/light/pill-cpp.svg" alt="原生應用程式" height="44"></picture></a>
   <a href="#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-glass.svg"><img src="docs/badges/light/pill-glass.svg" alt="Liquid Glass" height="44"></picture></a>
-  <a href="#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-themes.svg"><img src="docs/badges/light/pill-themes.svg" alt="4 種 macOS 主題" height="44"></picture></a>
-  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-apps.svg"><img src="docs/badges/light/pill-apps.svg" alt="19 種以上原生應用程式" height="44"></picture></a>
+  <a href="#screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-themes.svg"><img src="docs/badges/light/pill-themes.svg" alt="5 種 macOS 主題" height="44"></picture></a>
+  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-apps.svg"><img src="docs/badges/light/pill-apps.svg" alt="22 種以上原生應用程式" height="44"></picture></a>
   <a href="#siri-with-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-siri.svg"><img src="docs/badges/light/pill-siri.svg" alt="整合 AI 的 Siri" height="44"></picture></a>
-  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="15 種介面語言" height="44"></picture></a>
+  <a href="#features"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/pill-lang.svg"><img src="docs/badges/light/pill-lang.svg" alt="16 種介面語言" height="44"></picture></a>
 </p>
 
 <p align="center">
@@ -37,25 +37,47 @@
 
 </div>
 
-WacOS 在 Windows 之上運作，不會更換核心、驅動程式或既有 Windows 應用程式；它會改變你日常操作的桌面介面，包括選單列、Dock、Finder、Spotlight、控制中心、通知中心、Mission Control、Launchpad、視窗標題列，以及一系列內建應用程式。可選擇 macOS 27 **Golden Gate**、macOS Tahoe、macOS Sequoia，或經典 **Mac OS X Leopard**（2007）Aqua 外觀。
+WacOS 直接執行於 **Windows 11** 之上，不會更換核心、驅動程式、遊戲或既有 Windows 應用程式；它會改變你日常操作的桌面介面，包括選單列、Dock、Finder、Spotlight、控制中心、通知中心、Mission Control、Launchpad、幕前調度、動態島、視窗標題列，以及 22 種以上內建應用程式。可選擇 macOS 27 **Golden Gate**、macOS **Tahoe**（Liquid Glass）、macOS **Sequoia**、經典 **Mac OS X Leopard**（2007）Aqua，或 **System 1**（1984）單色 Macintosh 外觀。
+
+主要元件以原生 **Rust** 建置，使用 Win32、Direct2D、DirectWrite、Direct3D 11 與 DirectComposition，不使用 Electron 或 WebView。閒置時約使用單一 CPU 核心的 1%，動畫可配合顯示器更新率執行。
+
+### 🎬 操作示範
+
+<div align="center">
+
+<video src="https://github.com/smartworldarafath/WacOS/raw/main/docs/assets/wacos-demo.mp4" controls muted loop width="100%"></video>
+
+<sub><a href="https://github.com/smartworldarafath/WacOS/raw/main/docs/assets/wacos-demo.mp4">▶ 下載 MP4</a> · <a href="https://smartworldarafath.github.io/WacOS/#demo">🌐 在 WacOS 網站觀看</a></sub>
+
+</div>
 
 ### 快速資訊
 
 | 規格 | 說明 |
 |---|---|
-| **作業系統** | Windows 11（22H2 或更新版本） |
-| **架構與技術** | 原生 Windows 桌面程式；目前維護中的程式碼使用 Rust、Win32、Direct2D、DirectWrite 與 DirectComposition，不使用 Electron 或 WebView |
-| **內建主題** | macOS 27 Golden Gate、macOS Tahoe（Liquid Glass）、macOS Sequoia、Mac OS X Leopard（Aqua） |
+| **最新版本** | [`build-72`](https://github.com/smartworldarafath/WacOS/releases/latest)：System 1、Liquid Spring 動畫、動態桌布、Photo Booth 與通用 Mac 提示視窗 |
+| **作業系統** | Windows 11（22H2 或更新版本；x64 與原生 ARM64） |
+| **架構與技術** | 原生 Rust（Win32、Direct2D、DirectWrite、Direct3D 11、DirectComposition）；不使用 Electron 或 WebView |
+| **內建主題（5 種）** | macOS 27 Golden Gate、macOS Tahoe、macOS Sequoia、Mac OS X Leopard、System 1（1984） |
 | **桌面核心元件** | 選單列、Dock、Finder、Spotlight、控制中心、通知中心、Mission Control、Launchpad、幕前調度、快速查看、動態島與 Mac 樣式標題列 |
-| **內建應用程式** | 19 種以上：Finder、系統設定、活動監視器、終端機、計算機、備忘錄、提醒事項、行事曆、文字編輯、預覽程式、照片、音樂、QuickTime Player、時鐘、天氣、聯絡人、Time Machine、截圖與強制結束 |
+| **內建應用程式（22 種以上）** | Finder、系統設定、活動監視器、終端機、計算機、備忘錄、提醒事項、行事曆、文字編輯、預覽程式、照片、Photo Booth、地圖、App Store、封存工具、音樂、QuickTime Player、時鐘、天氣、聯絡人、Time Machine、截圖與強制結束 |
 | **AI 整合** | 整合 AI 的 Siri（`Win+S`）與備忘錄寫作工具；支援 Gemini、OpenAI、Claude、Groq、OpenRouter、Mistral、DeepSeek、Grok、Ollama 與 LM Studio |
-| **資源使用量** | 3440×1440 測試環境閒置時約使用 750 MB 記憶體、低於 1% CPU |
-| **介面語言** | 15 種；可在「系統設定」>「一般」>「語言」切換 |
+| **介面語言（16 種）** | 英文、葡萄牙文、西班牙文、法文、德文、義大利文、日文、簡體中文、繁體中文（台灣）、韓文、俄文、波蘭文、斯洛伐克文、土耳其文、越南文與阿拉伯文；可在「系統設定」>「一般」>「語言」切換 |
 | **原始碼與鏡像** | [專案網站](https://smartworldarafath.github.io/WacOS/) · [GitHub 原始碼](https://github.com/the-anonymous-vigilante/WacOS_2.0) · [Codeberg](https://codeberg.org/smartworldarafath/WacOS) · [Bitbucket](https://bitbucket.org/smartworldarafath/wacos) |
 
-https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
+<a id="whats-new"></a>
 
-**內容：**[畫面展示](#screenshots) · [功能](#features) · [整合 AI 的 Siri](#siri-with-ai) · [安裝](#install) · [安全性](#is-it-safe) · [常見問題](#frequently-asked-questions-faq) · [開發方向](#roadmap) · [支持專案](#support-the-project) · [建置](#build) · [授權條款](#license)
+## 最新更新：`build-72`
+
+- 新增 **System 1（1984）** 經典 1-bit Macintosh 主題，採用公眾領域 Chicago 字型，並調整 macOS 27 Golden Gate 主題細節。
+- 視窗、選單與 Dock 加入 **Liquid Spring** 彈性動畫，以及 **Liquid Lens** 玻璃折射效果。
+- 支援影片、GIF／WebP／APNG、網頁、macOS 動態 HEIC、Wallpaper Engine 與 Lively Wallpaper 動態桌布，並新增四款互動式桌布；遊戲、全螢幕或使用電池時會自動暫停。
+- 新增 **Photo Booth**、**地圖**、**App Store** 與 **封存工具**，並補上 QuickTime Player 的霧面標題列。
+- Windows 訊息方塊、TaskDialog、檔案複製衝突、列印面板、「開啟方式」、表情符號檢視器、Wi‑Fi／藍牙面板與程式錯誤提示，可改以原生 Mac 樣式呈現。
+- 新增 SF Symbols 圖示、控制中心螢幕鏡像，以及可同時顯示兩項即時活動（例如音樂與計時器）的純黑色 Dynamic Island。
+- 支援 x64 與原生 ARM64 Windows 11，並改善遊戲模式和顯示器更新率同步。
+
+**內容：**[畫面展示](#screenshots) · [最新更新](#whats-new) · [功能](#features) · [整合 AI 的 Siri](#siri-with-ai) · [安裝](#install) · [安全性](#is-it-safe) · [常見問題](#frequently-asked-questions-faq) · [開發方向](#roadmap) · [支持專案](#support-the-project) · [建置](#build) · [授權條款](#license)
 
 <a id="screenshots"></a>
 
@@ -63,7 +85,7 @@ https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 
 > 📸 所有畫面與影片由 [Codeberg](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots) 託管，另有 [Bitbucket 鏡像](https://bitbucket.org/smartworldarafath/wacos/src/main/docs/screenshots/)。點選圖片可直接前往 Codeberg 查看原圖。
 
-四種主題都能在「系統設定」>「外觀」>「主題」切換；切換主題不會更換你自己的桌布。
+五種主題都能在「系統設定」>「外觀」>「主題」切換；切換主題不會更換你自己的桌布。
 
 ### 1. macOS 27 Golden Gate
 
@@ -123,6 +145,10 @@ https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 | [![Leopard 的 Finder 與 Cover Flow](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-finder.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-finder.png) **Finder** 與 Cover Flow | [![Leopard 的系統偏好設定](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-system-preferences.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-system-preferences.png) **系統偏好設定** |
 | [![Leopard 的快速查看](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-quick-look.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-quick-look.png) **快速查看** HUD | [![關於這台 Mac](https://raw.githubusercontent.com/the-anonymous-vigilante/WacOS_2.0/main/docs/screenshots/leopard-about.png)](https://codeberg.org/smartworldarafath/WacOS/src/branch/main/docs/screenshots/leopard-about.png) **關於這台 Mac**與電腦實際規格 |
 
+### 5. System 1（1984）
+
+以早期 Macintosh 的單色 1-bit 介面為靈感，重現經典黑白桌面、選單列與視窗外觀。可在「系統設定」>「外觀」>「主題」切換；不會影響 Windows 桌布或檔案。
+
 <a id="features"></a>
 
 ## 功能
@@ -132,21 +158,22 @@ https://github.com/user-attachments/assets/02e58b90-9ccb-4b63-852a-8c0ebd2c3375
 - **更換圖示…**：在 Dock 或 Launchpad 中按一下滑鼠右鍵，即可為應用程式換上自己的 PNG／ICO 圖示，也能還原原始圖示。
 - **精靈縮小動畫**：由合成器繪製，視窗縮小至 Dock 時邊緣平順。
 - **桌面元件**：Finder、Spotlight、控制中心、通知中心、Mission Control、Launchpad、快速查看、幕前調度與螢幕角落快速操作。
+- **彈性動畫與 Liquid Glass**：視窗、選單、Dock、控制中心、通知中心、Mission Control、Launchpad、提示視窗與應用程式使用可中斷的彈簧動畫，並支援橡皮筋捲動、按壓回饋與速度調整；Liquid Lens 提供更平順的玻璃邊緣與色散效果。
 - **Spotlight**：搜尋應用程式、檔案、資料夾與網頁、計算數學式，並在輸入時自動完成最符合的結果；支援應用程式、檔案、動作與剪貼簿模式。也能搜尋 Windows 設定與工具，例如裝置管理員、程式移除、服務、顯示器、Wi‑Fi 與約 200 項控制台工作。
 - **Mac 樣式視窗標題列**：為其他應用程式視窗加上紅黃綠控制鈕、圓角與陰影；涵蓋 GIMP 3 等 GTK 應用程式。Chrome、Discord、Spotify 等 Chromium／Electron 應用程式會保留自己的標題列，但加上符合明暗外觀的圓角與 Mac 樣式邊框。
 - **Mac 樣式按鈕**：可選擇讓 Chrome、Discord 與其他 Electron 應用程式以 Mac 控制鈕取代 Windows 按鈕。這項實驗性功能預設關閉，可在「系統設定」>「桌面與 Dock」>「在自有標題列的應用程式中使用 Mac 按鈕」啟用。
 - **macOS 提示視窗**：用 Mac 風格提示取代 Windows 訊息方塊，並透過 Finder 顯示 Mac 風格的開啟／儲存面板。
-- **內建應用程式**：系統設定、活動監視器（含記憶體壓力）、終端機、計算機、備忘錄、提醒事項、行事曆、文字編輯、預覽程式、照片、音樂、QuickTime Player、時鐘、天氣、聯絡人、Time Machine、截圖與強制結束。
+- **內建應用程式**：Finder、系統設定、活動監視器（含記憶體壓力）、終端機、計算機、備忘錄、提醒事項、行事曆、文字編輯、預覽程式、照片、Photo Booth、地圖、App Store、封存工具、音樂、QuickTime Player、時鐘、天氣、聯絡人、Time Machine、截圖與強制結束。
 - **整合 AI 的 Siri**：可透過文字或語音提問，從 Spotlight、選單列或 `Win+S` 開啟；使用自己的 API 金鑰、本機模型，或電腦上已安裝的 AI 應用程式。詳見[整合 AI 的 Siri](#siri-with-ai)。
 - **類似 macOS 的記憶體管理**：支援記憶體壓力、App Nap 與可清除記憶體。
-- **主題**：macOS 27 Golden Gate、macOS Tahoe、macOS Sequoia 與 Mac OS X Leopard。
+- **主題**：macOS 27 Golden Gate、macOS Tahoe、macOS Sequoia、Mac OS X Leopard 與 System 1（1984）。
 - **動態島**（選用；「系統設定」>「控制中心」）：以膠囊或螢幕頂部瀏海顯示音樂、計時器、通知與音量；另提供最近 20 筆文字與檔案剪貼簿歷史記錄。歷史記錄會跨重新啟動保留，並以 Windows 使用者身分加密。
 - **遊戲模式**：遊戲進入前景時，WacOS 會暫停較耗資源的視覺效果（真實玻璃、滑鼠效果、螢幕角落快速操作與檔案索引），直到遊戲關閉。Riot Client、EA app、Ubisoft Connect、Battle.net 等啟動器不會被當成遊戲。可在「系統設定」>「能源」設定。
 - **Launchpad**：可隱藏個別應用程式（按一下滑鼠右鍵 >「從 Launchpad 隱藏」），也能一次隱藏所有 Windows 系統工具。
 - **外觀自訂**：圖示樣式（預設、深色、透明、著色）、強調色、淺色／深色外觀。
 - **桌面與通知自訂**：調整桌面圖示大小、格線間距、文字大小與小工具；設定通知橫幅時間與通知中心小工具；選擇選單列顯示於所有顯示器或僅主顯示器。
 - **行事曆、天氣與時鐘**：行事曆支援所在國家的假日以及週一／週日作為一週起始日；天氣可選擇任何城市；時鐘可加入自訂城市與鬧鐘。
-- **15 種介面語言**：英文（預設）、葡萄牙文、西班牙文、法文、德文、義大利文、日文、簡體中文、繁體中文（台灣）、韓文、俄文、波蘭文、土耳其文、越南文與阿拉伯文。日期格式也會依語言調整。
+- **16 種介面語言**：英文（預設）、葡萄牙文、西班牙文、法文、德文、義大利文、日文、簡體中文、繁體中文（台灣）、韓文、俄文、波蘭文、斯洛伐克文、土耳其文、越南文與阿拉伯文。日期格式也會依語言調整。
 
 <a id="siri-with-ai"></a>
 
@@ -172,7 +199,7 @@ WacOS 中的 **Siri** 能透過你選擇的 AI 服務回答問題。回答會在
 
 ## 安裝
 
-1. 從[最新版本](https://github.com/the-anonymous-vigilante/WacOS_2.0/releases/latest)下載 `WacOS-<date>.zip`。
+1. 從 [WacOS 最新版本](https://github.com/smartworldarafath/WacOS/releases/latest)下載 `WacOS-build-72.zip`（或更新版本）。
 2. 解壓縮至任意位置並開啟 **`WacOSSetup.exe`**。這個程式可安裝、更新、變更與解除安裝 WacOS，操作方式類似 macOS 安裝程式。
 
 版本壓縮檔包含以下字型、音效與游標（這些資源不在儲存庫中，`WacOSSetup.exe` 也不會下載它們）。資源各自屬於原作者，並不適用 WacOS 授權條款（詳見[授權條款](#license)）：
@@ -282,14 +309,14 @@ rust-teste\build-rust.ps1 -Unica
 
 ## 原始碼結構
 
-完整原始碼、工具、安裝程式、圖示資源與媒體也由 [Codeberg](https://codeberg.org/smartworldarafath/WacOS)、[Bitbucket](https://bitbucket.org/smartworldarafath/wacos) 與 [`WacOS_2.0` 子模組](./WacOS_2.0)提供：
+目前主要維護的是 Rust 版本。完整原始碼、工具、安裝程式、圖示資源與媒體由 [`WacOS_2.0` 子模組](./WacOS_2.0)提供，也可從 [Codeberg](https://codeberg.org/smartworldarafath/WacOS) 與 [Bitbucket](https://bitbucket.org/smartworldarafath/wacos) 瀏覽：
 
-- `src/shell`：桌面 Shell（選單列、Dock、Spotlight、控制中心、Mission Control、Liquid Glass 等）。
-- `src/finder`、`src/ajustes`（系統設定）、`src/monitor`（活動監視器）與 `src/*`：Finder、系統設定、活動監視器等應用程式。
-- `src/janelas`、`src/titulos`：其他應用程式視窗的 Mac 樣式標題列，以及獨立標題列程式。
-- `src/menu`、`src/comum`：內容選單與共用程式碼（名稱、語言、玻璃效果與陰影）。
-- `instalador`、`tools`：安裝、更新、解除安裝、建置與套件工具。
-- `icones`、`docs/screenshots`：Sequoia、Tahoe、SF Symbols 圖示資源與媒體。
+- `rust-teste/shell`：桌面 Shell（選單列、Dock、Spotlight、控制中心、Mission Control、動態島、Liquid Glass 等）。
+- `rust-teste/apps`：Finder、系統設定、活動監視器、Photo Booth、地圖、App Store、封存工具與其他內建應用程式。
+- `rust-teste/janelas`：其他應用程式視窗的 Mac 樣式標題列與相關掛勾程式。
+- `rust-teste/comum`：共用元件、語言字典、圖示名稱、玻璃效果與陰影。
+- `instalador`、`tools`：安裝、更新、解除安裝、建置與封裝工具。
+- `icones`、`docs/screenshots`：Sequoia、Tahoe、System 1、SF Symbols 圖示資源與媒體。
 
 ## 效能
 
@@ -322,7 +349,7 @@ Apple 圖示、字型、音效與桌布，以及版本套件中的第三方圖�
 
 ### WacOS 是什麼？
 
-WacOS 是 Windows 11 上的原生桌面 Shell，可重現 macOS 桌面體驗，包括選單列、Dock、Finder、Spotlight、控制中心、通知中心、Mission Control、Launchpad、幕前調度、Liquid Glass、macOS 視窗標題列、整合 AI 的 Siri 與 19 種以上內建應用程式；不使用 Electron 或 WebView。
+WacOS 是 Windows 11 上以原生 Rust 建置的桌面 Shell，可重現 macOS 桌面體驗，包括選單列、Dock、Finder、Spotlight、控制中心、通知中心、Mission Control、Launchpad、幕前調度、Liquid Glass、macOS 視窗標題列、整合 AI 的 Siri 與 22 種以上內建應用程式；不使用 Electron 或 WebView。
 
 ### WacOS 如何避免影響 Windows 應用程式或遊戲？
 
@@ -330,7 +357,7 @@ WacOS 在標準 Windows 11 核心與驅動程式之上，以使用者模式執�
 
 ### WacOS 內含哪些 macOS 主題？
 
-可在「系統設定」>「外觀」>「主題」切換 **macOS 27 Golden Gate**、**macOS Tahoe（Liquid Glass）**、**macOS Sequoia** 與 **Mac OS X Leopard（2007 Aqua）**，不會更換你的桌布。
+可在「系統設定」>「外觀」>「主題」切換 **macOS 27 Golden Gate**、**macOS Tahoe（Liquid Glass）**、**macOS Sequoia**、**Mac OS X Leopard（2007 Aqua）** 與 **System 1（1984）**，不會更換你的桌布。
 
 ### 完整原始碼在哪裡？
 
